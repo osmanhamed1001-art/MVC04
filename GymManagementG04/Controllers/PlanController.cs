@@ -45,6 +45,7 @@ namespace GymManagementG04.Controllers
 
         }
 
+
         [HttpGet]
         public async Task<IActionResult> Edit(int id, CancellationToken ct)
         {
